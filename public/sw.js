@@ -1,6 +1,6 @@
 // Service worker mínimo: permite abrir la app sin conexión.
 // Páginas: primero la red (para tener siempre la última versión); recursos: primero la caché.
-const CACHE = 'materias-jvg-v2'
+const CACHE = 'materias-jvg-v3'
 
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (e) => {
@@ -23,7 +23,9 @@ self.addEventListener('fetch', (e) => {
     return res
   }
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then(guardar).catch(() => caches.match(req).then((r) => r || caches.match('./'))))
+    // no-cache: revalida con el servidor aunque el navegador tenga la página guardada
+    const fresco = new Request(req.url, { cache: 'no-cache', credentials: 'same-origin' })
+    e.respondWith(fetch(fresco).then(guardar).catch(() => caches.match(req).then((r) => r || caches.match('./'))))
   } else {
     e.respondWith(caches.match(req).then((r) => r || fetch(req).then(guardar)))
   }
