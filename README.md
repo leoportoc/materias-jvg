@@ -18,7 +18,7 @@ _Instalar app_; Safari: compartir → _Agregar a inicio_). Queda con el ícono d
 conexión. En la compu, Chrome/Edge muestran un botón de instalar en la barra de direcciones.
 
 Cada `push` a `main` se publica solo en GitHub Pages (`.github/workflows/deploy.yml`).
-Los íconos se regeneran desde `datos/logo-jvg.png` con `python3 scripts/generar-iconos.py`.
+Los íconos se regeneran desde `datos/logo-jvg-original.png` con `python3 scripts/generar-iconos.py`.
 
 ## Cómo funciona
 
