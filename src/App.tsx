@@ -20,6 +20,7 @@ import { MenuAcciones, type Accion } from './components/MenuAcciones'
 import { ESTILO } from './components/estilos'
 import { Icon } from './components/Icon'
 import { Apariencia } from './components/Apariencia'
+import logoJvg from './assets/logo-jvg.png'
 
 type Filtro = 'todas' | 'aprobadas' | 'pendientes' | 'disponibles' | 'cursando'
 type Vista = 'anio' | 'cuat'
@@ -194,7 +195,7 @@ export default function App() {
     <div className="mx-auto max-w-7xl px-4 pb-16 sm:px-6">
       <header className="flex flex-wrap items-center gap-3 py-5 sm:py-6">
         <div className="flex min-w-0 flex-1 items-center gap-3">
-          <img src="./icon-192.png" alt="" className="size-11 shrink-0 rounded-xl sm:size-12" />
+          <img src={logoJvg} alt="" className="size-11 shrink-0 rounded-xl sm:size-12" />
           <div className="min-w-0">
             <p className="text-xs font-semibold tracking-wide text-accent uppercase">Materias {plan.institucion}</p>
             <h1 className="text-lg leading-tight font-semibold sm:text-2xl">{plan.carrera}</h1>

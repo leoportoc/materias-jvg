@@ -70,3 +70,4 @@ icono(192, 0.82, 0.22).save('public/icon-192.png', optimize=True)
 icono(512, 0.64, 0).save('public/icon-maskable-512.png', optimize=True)
 icono(180, 0.8, 0).convert('RGB').save('public/apple-touch-icon.png', optimize=True)
 icono(64, 0.9, 0.2).save('public/favicon.png', optimize=True)
+icono(192, 0.82, 0.22).save('src/assets/logo-jvg.png', optimize=True)  # logo del encabezado
