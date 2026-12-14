@@ -1,0 +1,880 @@
+{
+  "carrera": "Profesorado de Educación Secundaria en Física",
+  "institucion": "JVG",
+  "generado": "2026-12-13",
+  "materias": [
+    {
+      "id": 1,
+      "nombre": "Física I",
+      "anio": 1,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 2,
+      "nombre": "Análisis Matemático I",
+      "anio": 1,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 3,
+      "nombre": "Álgebra I",
+      "anio": 1,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 4,
+      "nombre": "Geometría",
+      "anio": 1,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 5,
+      "nombre": "Seminario Experimental I",
+      "anio": 1,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 6,
+      "nombre": "Trabajo de Campo I",
+      "anio": 1,
+      "periodo": "cuat",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": [
+          8
+        ]
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 7,
+      "nombre": "Lectura, Escritura y Oralidad I",
+      "anio": 1,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 8,
+      "nombre": "Pedagogía",
+      "anio": 1,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 9,
+      "nombre": "Nuevas Tecnologías",
+      "anio": 1,
+      "periodo": "cuat",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 10,
+      "nombre": "Física II",
+      "anio": 2,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          1,
+          2
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "nombre": "Análisis Matemático II",
+      "anio": 2,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          2,
+          4
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          2
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "nombre": "Álgebra II",
+      "anio": 2,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          3
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          3
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "nombre": "Química",
+      "anio": 2,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 14,
+      "nombre": "Seminario Experimental II",
+      "anio": 2,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [
+          5
+        ],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 15,
+      "nombre": "Trabajo de Campo II",
+      "anio": 2,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          1
+        ],
+        "finales": [
+          6
+        ],
+        "simultaneas": [
+          18,
+          17
+        ]
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 16,
+      "nombre": "Didáctica General",
+      "anio": 2,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          8
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          6,
+          8
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "nombre": "Psicología Educacional",
+      "anio": 2,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 18,
+      "nombre": "Sujetos del Nivel",
+      "anio": 2,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 19,
+      "nombre": "Física III A",
+      "anio": 3,
+      "periodo": "1c",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          10,
+          11
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "nombre": "Física III B",
+      "anio": 3,
+      "periodo": "2c",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          1,
+          11
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "nombre": "Seminario de Física",
+      "anio": 3,
+      "periodo": "1c",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          2,
+          3,
+          9
+        ],
+        "finales": [
+          1
+        ],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          2
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "nombre": "Astrofísica",
+      "anio": 3,
+      "periodo": "2c",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          10
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 23,
+      "nombre": "Matemática Superior A",
+      "anio": 3,
+      "periodo": "1c",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          11,
+          12
+        ],
+        "finales": [
+          2
+        ],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          4,
+          11
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "nombre": "Astronomía",
+      "anio": 3,
+      "periodo": "2c",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          1,
+          4,
+          2
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "nombre": "Didáctica de la Física I",
+      "anio": 3,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          10,
+          14,
+          16,
+          17,
+          18
+        ],
+        "finales": [
+          7,
+          8,
+          15
+        ],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          1,
+          16,
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "nombre": "Trabajo de Campo III",
+      "anio": 3,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          10,
+          14,
+          16,
+          17,
+          18
+        ],
+        "finales": [
+          7,
+          8,
+          15
+        ],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          1,
+          16,
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "nombre": "Derechos Humanos, Estado y Sociedad",
+      "anio": 3,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 28,
+      "nombre": "Educación Sexual Integral",
+      "anio": 3,
+      "periodo": "cuat",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 29,
+      "nombre": "Filosofía",
+      "anio": 3,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          8
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 30,
+      "nombre": "Lectura, Escritura y Oralidad II",
+      "anio": 3,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [
+          7
+        ],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 31,
+      "nombre": "Física IV",
+      "anio": 4,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          11,
+          13,
+          19
+        ],
+        "finales": [
+          10
+        ],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          11,
+          13,
+          19
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "nombre": "Física Teórica I A",
+      "anio": 4,
+      "periodo": "1c",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          11
+        ],
+        "finales": [
+          10
+        ],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          11
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "nombre": "Física Experimental",
+      "anio": 4,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          19,
+          20
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          10,
+          19
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "nombre": "Didáctica de la Física II para el Nivel Medio",
+      "anio": 4,
+      "periodo": "2c",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          13,
+          19,
+          20,
+          22,
+          25,
+          26
+        ],
+        "finales": [],
+        "simultaneas": [
+          31
+        ]
+      },
+      "rendir": {
+        "finales": [
+          10,
+          25,
+          26
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "nombre": "Residencia Pedagógica para el Nivel Medio",
+      "anio": 4,
+      "periodo": "2c",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          13,
+          19,
+          20,
+          22,
+          25,
+          26
+        ],
+        "finales": [],
+        "simultaneas": [
+          31
+        ]
+      },
+      "rendir": {
+        "finales": [
+          10,
+          25,
+          26
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "nombre": "Epistemología e Historia de la Física",
+      "anio": 4,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [
+          3,
+          10,
+          29
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          10
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "nombre": "Historia de la Educación Argentina",
+      "anio": 4,
+      "periodo": "anual",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [
+          8
+        ],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 38,
+      "nombre": "Sistema y Política Educativa",
+      "anio": 4,
+      "periodo": "2c",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [
+          8
+        ],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 39,
+      "nombre": "Lengua Extranjera",
+      "anio": 4,
+      "periodo": "cuat",
+      "electiva": false,
+      "cursar": {
+        "cursadas": [],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": []
+      }
+    },
+    {
+      "id": 40,
+      "nombre": "Matemática Superior B",
+      "anio": 5,
+      "periodo": "2c",
+      "electiva": true,
+      "cursar": {
+        "cursadas": [
+          23
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          23
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "nombre": "Física Teórica II",
+      "anio": 5,
+      "periodo": "anual",
+      "electiva": true,
+      "cursar": {
+        "cursadas": [
+          19,
+          20,
+          40
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          10,
+          11,
+          19,
+          20,
+          40
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "nombre": "Física Teórica I B",
+      "anio": 5,
+      "periodo": "anual",
+      "electiva": true,
+      "cursar": {
+        "cursadas": [
+          32
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          32
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "nombre": "Mecánica Cuántica",
+      "anio": 5,
+      "periodo": "anual",
+      "electiva": true,
+      "cursar": {
+        "cursadas": [
+          40,
+          31
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          40
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "nombre": "Didáctica de la Física II Nivel Superior",
+      "anio": 5,
+      "periodo": "anual",
+      "electiva": true,
+      "cursar": {
+        "cursadas": [
+          31,
+          32,
+          34,
+          36
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          19,
+          20,
+          34
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "nombre": "Residencia Pedagógica Nivel Superior",
+      "anio": 5,
+      "periodo": "cuat",
+      "electiva": true,
+      "cursar": {
+        "cursadas": [
+          31,
+          32,
+          34,
+          36
+        ],
+        "finales": [],
+        "simultaneas": []
+      },
+      "rendir": {
+        "finales": [
+          19,
+          20,
+          34
+        ]
+      }
+    }
+  ]
+}
