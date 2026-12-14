@@ -11,7 +11,7 @@ import {
   estadoVisual,
   type EstadoVisual,
 } from './lib/logic'
-import { descargar, useLocalStorage } from './lib/storage'
+import { descargar, leer, useLocalStorage } from './lib/storage'
 import { exportarExcel, exportarPDF } from './lib/exporters'
 import { Dashboard } from './components/Dashboard'
 import { MateriaCard } from './components/MateriaCard'
@@ -32,6 +32,19 @@ const FILTROS: { id: Filtro; label: string; pasa: (v: EstadoVisual) => boolean }
   { id: 'cursando', label: 'En curso', pasa: (v) => v === 'cursando' || v === 'regular' },
 ]
 
+/**
+ * Progreso de arranque. Si el navegador tiene guardada la carga inicial vieja (v1, todas por final)
+ * sin modificar, se reemplaza por la nueva; si el usuario la editó, se respeta.
+ */
+function progresoGuardadoOInicial(): ProgresoMap {
+  const v1 = leer<ProgresoMap | null>('jvg-progreso-v1', null)
+  if (!v1) return progresoInicial
+  const intacto = Object.values(v1).every(
+    (x) => x.estado === 'aprobada' && x.modalidad !== 'promocion' && !x.fecha && !x.parciales?.length,
+  )
+  return intacto && Object.keys(v1).length === 16 ? progresoInicial : v1
+}
+
 const ORDEN_PERIODO: Periodo[] = ['anual', '1c', '2c', 'cuat']
 
 const sinTildes = (s: string) =>
@@ -42,7 +55,7 @@ const sinTildes = (s: string) =>
 
 export default function App() {
   const [planPropio, setPlanPropio] = useLocalStorage<Plan | null>('jvg-plan-v1', null)
-  const [progreso, setProgreso] = useLocalStorage<ProgresoMap>('jvg-progreso-v1', progresoInicial)
+  const [progreso, setProgreso] = useLocalStorage<ProgresoMap>('jvg-progreso-v2', progresoGuardadoOInicial)
   const [filtro, setFiltro] = useLocalStorage<Filtro>('jvg-filtro', 'todas')
   const [vista, setVista] = useLocalStorage<Vista>('jvg-vista', 'anio')
   const [verElectivo, setVerElectivo] = useLocalStorage('jvg-ver-electivo', false)

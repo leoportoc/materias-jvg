@@ -1,11 +1,11 @@
 # Genera los íconos de la app a partir de datos/logo-jvg-original.png (logo sobre fondo blanco).
-# Quita el blanco de afuera (no el del pergamino) y pone el logo sobre el azul pizarra de la app.
+# Quita el blanco de afuera (no el del pergamino) y pone el logo sobre el fondo de la app.
 # Uso: python3 scripts/generar-iconos.py
 from collections import deque
 
 from PIL import Image, ImageDraw, ImageFilter
 
-FONDO = (22, 25, 34, 255)  # azul pizarra de la app (--bg)
+FONDO = (22, 25, 34, 255)  # fondo de la app, paleta Medianoche (--bg)
 
 
 def es_fondo(px):

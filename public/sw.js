@@ -1,6 +1,6 @@
 // Service worker mínimo: permite abrir la app sin conexión.
 // Páginas: primero la red (para tener siempre la última versión); recursos: primero la caché.
-const CACHE = 'materias-jvg-v1'
+const CACHE = 'materias-jvg-v2'
 
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (e) => {
